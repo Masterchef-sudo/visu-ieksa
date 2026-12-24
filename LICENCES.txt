@@ -1,0 +1,6 @@
+Cilveku modeli un kustibas: Microsoft Rocketbox Avatar Library, MIT License, (c) 2020 Microsoft
+https://github.com/microsoft/Microsoft-Rocketbox
+3D dzinejs: three.js, MIT License. Enojums: N8AO, CC0.
+Karsu attela figuras: Vector Playing Cards (Byron Knoll / notpeter), public domain.
+Apkartejas gaismas attels: @pmndrs/assets (Poly Haven), CC0. Koka tekstura: three.js examples, MIT.
+Fonti: Barlow Semi Condensed, Limelight, SIL Open Font License.
